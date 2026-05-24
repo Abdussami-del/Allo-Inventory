@@ -280,6 +280,7 @@ allo-inventory/
 ├── app/
 │   ├── api/
 │   │   ├── products/route.ts           # GET with lazy cleanup
+│   │   ├── warehouses/route.ts         # GET list warehouses
 │   │   ├── reservations/
 │   │   │   ├── route.ts                # POST (create) + GET (list)
 │   │   │   └── [id]/
@@ -318,6 +319,7 @@ allo-inventory/
 | Method | Endpoint | Description | Status Codes |
 |--------|----------|-------------|-------------|
 | `GET` | `/api/products` | List products with computed availability | 200 |
+| `GET` | `/api/warehouses` | List all warehouses | 200 |
 | `POST` | `/api/reservations` | Create a reservation (with locking) | 201, 400, 404, 409, 500 |
 | `GET` | `/api/reservations` | List all reservations | 200 |
 | `POST` | `/api/reservations/[id]/confirm` | Confirm a pending reservation | 200, 404, 409, 410 |
